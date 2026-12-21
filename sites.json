@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "updatedAt": "2026-11-30T05:08:33Z",
+  "version": 5,
+  "updatedAt": "2026-12-21T00:12:04Z",
   "sites": [
     {
       "id": "peterborough",
@@ -385,6 +385,114 @@
       "name": "Frankston Pier",
       "lat": -38.14612,
       "lng": 145.11458
+    },
+    {
+      "id": "indented-head-pipelines",
+      "name": "The Pipelines, Indented Head",
+      "lat": -38.1493,
+      "lng": 144.7173
+    },
+    {
+      "id": "point-lonsdale-back-beach",
+      "name": "Point Lonsdale Back Beach",
+      "lat": -38.2891,
+      "lng": 144.6042
+    },
+    {
+      "id": "collendina-beach",
+      "name": "Collendina Beach, Ocean Grove",
+      "lat": -38.2739,
+      "lng": 144.5519
+    },
+    {
+      "id": "point-roadknight",
+      "name": "Point Roadknight, Anglesea",
+      "lat": -38.4294,
+      "lng": 144.1794
+    },
+    {
+      "id": "urquhart-bluff",
+      "name": "Urquhart Bluff",
+      "lat": -38.4359,
+      "lng": 144.1323
+    },
+    {
+      "id": "eastern-view-reef",
+      "name": "Eastern View Reef",
+      "lat": -38.4726,
+      "lng": 144.0451
+    },
+    {
+      "id": "blanket-bay",
+      "name": "Blanket Bay, Cape Otway",
+      "lat": -38.8285,
+      "lng": 143.5840
+    },
+    {
+      "id": "point-bunbury",
+      "name": "Point Bunbury, Apollo Bay",
+      "lat": -38.7611,
+      "lng": 143.6796
+    },
+    {
+      "id": "childers-cove",
+      "name": "Childers Cove",
+      "lat": -38.4894,
+      "lng": 142.6732
+    },
+    {
+      "id": "crofts-bay",
+      "name": "Crofts Bay, Peterborough",
+      "lat": -38.5878,
+      "lng": 142.8409
+    },
+    {
+      "id": "port-campbell-bay",
+      "name": "Port Campbell Bay",
+      "lat": -38.6195,
+      "lng": 142.9926
+    },
+    {
+      "id": "levys-point",
+      "name": "Levys Point, Warrnambool",
+      "lat": -38.3851,
+      "lng": 142.4373
+    },
+    {
+      "id": "killarney-beach",
+      "name": "Killarney Beach",
+      "lat": -38.3566,
+      "lng": 142.3088
+    },
+    {
+      "id": "pea-soup-beach",
+      "name": "Pea Soup Beach, Port Fairy",
+      "lat": -38.3926,
+      "lng": 142.2317
+    },
+    {
+      "id": "the-crags",
+      "name": "The Crags",
+      "lat": -38.3717,
+      "lng": 142.1097
+    },
+    {
+      "id": "yellow-rock-beach",
+      "name": "Yellow Rock Beach, Nelson Bay",
+      "lat": -38.3882,
+      "lng": 141.5820
+    },
+    {
+      "id": "murrells-beach",
+      "name": "Murrells Beach, Cape Nelson",
+      "lat": -38.4030,
+      "lng": 141.5284
+    },
+    {
+      "id": "boatshed-cape-bridgewater",
+      "name": "The Boatshed, Cape Bridgewater",
+      "lat": -38.3769,
+      "lng": 141.4074
     }
   ]
 }
